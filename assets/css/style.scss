@@ -107,3 +107,17 @@ body {
 }
 
 .hero .contacts { margin-top: 1.3rem; }
+
+/* Dated entries */
+.entry {
+  display: grid;
+  grid-template-columns: 7rem 1fr;
+  gap: 1.5rem;
+  padding: 1.2rem 0;
+  border-bottom: 1px solid var(--line);
+}
+.when { color: var(--head); font-weight: 600; }
+
+@media (max-width: 42em) {
+  .entry { grid-template-columns: 1fr; gap: 0.3rem; }
+}
