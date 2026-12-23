@@ -54,3 +54,35 @@ body,
 body { line-height: 1.65; }
 .site-name { font-size: 1.35rem; }
 .hero h1 { font-weight: 700; }
+
+
+
+
+/* Colours: gold and Mathematica blue */
+:root {
+  --head: #34527d;
+  --link: #3f6296;
+  --line: #e8dcb5;
+  --bar1: #ffcc00;
+  --bar2: #e19c24;
+  --bar-text: #1c2533;
+}
+
+:root[data-theme="dark"] {
+  --head: #f0c343;
+  --link: #93b4e3;
+  --line: #3a3f47;
+  --bar1: #c9a000;
+  --bar2: #b07a18;
+  --bar-text: #12161c;
+}
+
+.topbar a,
+.tools button { color: var(--bar-text); }
+
+.main-content h2 {
+  padding-bottom: 0.3rem;
+  border-bottom: 3px solid var(--bar1);
+}
+
+.contacts a:hover { border-color: var(--bar2); }
