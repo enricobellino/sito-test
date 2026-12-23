@@ -1,0 +1,7 @@
+# One block per simulation. Put the files (.gif or .mp4) in assets/sim/
+- title: Simulation 1
+  file: sim1.mp4
+  caption: Short description of what is shown.
+- title: Simulation 2
+  file: sim2.gif
+  caption: Short description of what is shown.

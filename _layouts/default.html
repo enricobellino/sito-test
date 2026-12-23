@@ -5,13 +5,21 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>{% if page.title %}{{ page.title }} | {% endif %}{{ site.title }}</title>
     <meta name="description" content="{{ site.description }}">
+    <script>
+      var t; try { t = localStorage.getItem('theme'); } catch (e) {}
+      document.documentElement.dataset.theme = t || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      function toggleTheme() {
+        var d = document.documentElement.dataset;
+        d.theme = d.theme === 'dark' ? 'light' : 'dark';
+        try { localStorage.setItem('theme', d.theme); } catch (e) {}
+      }
+    </script>
     <link rel="stylesheet" href="{{ '/assets/css/style.css?v=' | append: site.github.build_revision | relative_url }}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
   </head>
   <body>
     <header class="page-header topbar" role="banner">
       <a class="site-name" href="{{ '/' | relative_url }}">{{ site.title }}</a>
-      <button class="menu-toggle" type="button" aria-label="Menu" aria-controls="site-nav" aria-expanded="false"
-              onclick="this.setAttribute('aria-expanded', document.getElementById('site-nav').classList.toggle('open'))">&#9776;</button>
       <nav id="site-nav">
         <a href="{{ '/' | relative_url }}">Home</a>
         {% for path in site.header_pages %}
@@ -19,22 +27,16 @@
           {% if item %}<a href="{{ item.url | relative_url }}">{{ item.title }}</a>{% endif %}
         {% endfor %}
       </nav>
+      <div class="tools">
+        <button type="button" onclick="toggleTheme()" aria-label="Switch light or dark mode">&#9680;</button>
+        <button class="menu-toggle" type="button" aria-label="Menu" aria-controls="site-nav" aria-expanded="false"
+                onclick="this.setAttribute('aria-expanded', document.getElementById('site-nav').classList.toggle('open'))">&#9776;</button>
+      </div>
     </header>
 
     <main class="main-content" role="main">
       {{ content }}
-
-      <footer class="site-footer" style="text-align: center;">
-        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-        <span class="site-footer-owner"><strong>Contacts</strong></span><br>
-        <div class="footer-contacts">
-          <span><a href="mailto:{{ site.email }}"><i class="fa-solid fa-envelope"></i> enrico[dot]bellino[at]unito[dot]it</a></span>
-          <span><a href="https://unito.webex.com/meet/enrico.bellino"><i class="fa-solid fa-video"></i> Webex Room</a></span>
-          <span><a href="https://www.linkedin.com/in/enricobellino/"><i class="fa-brands fa-linkedin"></i> LinkedIn</a></span>
-          <span><a href="https://github.com/enricobellino"><i class="fa-brands fa-github"></i> GitHub</a></span>
-        </div>
-        <span>Department of Mathematics “G. Peano”, University of Turin</span>
-      </footer>
+      <footer class="site-footer">Department of Mathematics “G. Peano”, University of Turin</footer>
     </main>
   </body>
 </html>

@@ -1,13 +1,14 @@
 title: Enrico Bellino
 email: enrico.bellino@unito.it
 description: |-
-  PhD student in Modeling and Data Science, 
+  PhD student in Modeling and Data Science,
   Department of Mathematics “G. Peano”, University of Turin.
-# theme: minima
 remote_theme: pages-themes/cayman@v0.2.0
 plugins:
-- jekyll-remote-theme # add this line to the plugins list if you already have one
+- jekyll-remote-theme
 
 header_pages:
   - publications.md
   - teaching.md
+  - education.md
+  - contacts.md
