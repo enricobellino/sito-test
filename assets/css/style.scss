@@ -99,3 +99,9 @@ body {
 @media (max-width: 42em) {
   .main-content { padding-top: 2rem; }
 }
+
+.contacts span {
+  padding: 0.4rem 0.8rem;
+  border: 1px solid var(--line);
+  border-radius: 0.3rem;
+}
