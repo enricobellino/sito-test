@@ -4,6 +4,9 @@ title: Publications
 permalink: /publications/
 ---
 
-## Publications
+<h2>Publications</h2>
 
-No publications yet.
+<div class="entry">
+<span class="when">Year</span>
+<div><strong>Title</strong><br>Authors<br><a href="https://arxiv.org/">arXiv</a></div>
+</div>
