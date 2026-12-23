@@ -42,3 +42,21 @@ figure img, figure video { max-width: 100%; border: 1px solid var(--line); }
   .hero h1 { font-size: 2.2rem; }
   .hero img { width: 150px; height: 150px; }
 }
+
+/* Fonts */
+body { font-family: "Inter", sans-serif; }
+
+.site-name,
+.main-content h1,
+.main-content h2,
+.main-content h3 {
+  font-family: "EB Garamond", Georgia, serif;
+  font-weight: 400;
+}
+
+.site-name { font-size: 1.5rem; }
+.hero h1 { font-size: 3.8rem; }
+
+@media (max-width: 42em) {
+  .hero h1 { font-size: 2.8rem; }
+}
