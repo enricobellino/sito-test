@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Extra
+title: Materials
 permalink: /materials/
 ---
 
