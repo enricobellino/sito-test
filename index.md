@@ -14,3 +14,16 @@ layout: default
   </div>
   <img src="{{ '/assets/img/photo.jpg' | relative_url }}" alt="Portrait of {{ site.title }}">
 </div>
+
+
+<h2>News</h2>
+
+{% for post in site.posts %}
+<div class="entry">
+<span class="when">{{ post.date | date: "%-d %b %Y" }}</span>
+<div>
+<h3>{{ post.title }}</h3>
+{{ post.content }}
+</div>
+</div>
+{% endfor %}
