@@ -4,12 +4,12 @@ title: Materials
 permalink: /materials/
 ---
 
-## Extra
+## Additional materials
 
 ### Codes
 
 Coming soon.
 
-### Additional figures
+### Figures
 
 Coming soon.
