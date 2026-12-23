@@ -77,28 +77,10 @@ body { line-height: 1.65; }
 
 .contacts a:hover { border-color: var(--accent); }
 
-/* Colours: black hole and accretion disk */
-:root {
-  --text: #2b2e38;
-  --head: #9a4d00;
-  --link: #8a4b00;
-  --line: #e6ddd2;
-  --bar1: #080b18;
-  --bar2: #2a1c2e;
-  --accent: #f28c0f;
-}
-
-:root[data-theme="dark"] {
-  --bg: #080b14;
-  --text: #dcdde3;
-  --head: #ffb02e;
-  --link: #ffc266;
-  --line: #2a2d3d;
-  --bar1: #000000;
-  --bar2: #1c1424;
-}
-
-.site-name { color: #ffb02e !important; }
+/* Colours: gold on charcoal */
+:root { --bar1: #23221f; --bar2: #35322a; }
+:root[data-theme="dark"] { --bar1: #161512; --bar2: #25231d; }
+.site-name { color: #e8b923 !important; }
 
 /* Footer at the bottom, more space under the top bar */
 body {
