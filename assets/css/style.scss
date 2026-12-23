@@ -3,7 +3,7 @@
 
 @import 'jekyll-theme-cayman';
 
-:root { --bg: #fff; --text: #606c71; --head: #159957; --link: #1e6bb8; --line: #dce6f0; --bar1: #155799; --bar2: #159957; }
+:root { --bg: #fff; --text: #3d474d; --head: #159957; --link: #1e6bb8; --line: #dce6f0; --bar1: #155799; --bar2: #159957; }
 :root[data-theme="dark"] { --bg: #14191d; --text: #d3dade; --head: #4fc28a; --link: #7ab8ee; --line: #2c3940; --bar1: #0d3157; --bar2: #0c5231; color-scheme: dark; }
 
 body { background: var(--bg); color: var(--text); }
