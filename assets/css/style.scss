@@ -55,24 +55,24 @@ body { line-height: 1.65; }
 .site-name { font-size: 1.35rem; }
 .hero h1 { font-weight: 700; }
 
-/* Colours: deep green and mandarin */
+/* Colours: dark golds */
 :root {
-  --text: #2f3a37;
-  --head: #14503c;
-  --link: #17664b;
-  --line: #d5ded9;
-  --bar1: #0f3d30;
-  --bar2: #1b6348;
-  --accent: #f2a20c;
+  --text: #38342b;
+  --head: #6e5000;
+  --link: #855f00;
+  --line: #e4dcc6;
+  --bar1: #6e5000;
+  --bar2: #9a7000;
+  --accent: #f2a900;
 }
 
 :root[data-theme="dark"] {
-  --text: #d3dcd8;
-  --head: #f2b134;
-  --link: #6fcba4;
-  --line: #2c3b36;
-  --bar1: #0a2a21;
-  --bar2: #124533;
+  --text: #ddd8ca;
+  --head: #f2b824;
+  --link: #e3bd63;
+  --line: #3b362a;
+  --bar1: #3f2f04;
+  --bar2: #6a4e05;
 }
 
 .page-header.topbar { border-bottom: 4px solid var(--accent); }
