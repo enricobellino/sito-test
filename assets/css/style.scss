@@ -75,13 +75,6 @@ body { line-height: 1.65; }
   --bar2: #6a4e05;
 }
 
-.page-header.topbar { border-bottom: 4px solid var(--accent); }
-
-.main-content h2 {
-  padding-bottom: 0.3rem;
-  border-bottom: 2px solid var(--accent);
-}
-
 .contacts a:hover { border-color: var(--accent); }
 
 /* Footer at the bottom, more space under the top bar */
