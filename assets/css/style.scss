@@ -121,3 +121,7 @@ body {
 @media (max-width: 42em) {
   .entry { grid-template-columns: 1fr; gap: 0.3rem; }
 }
+
+/* Contacts page: icons in the left margin */
+.info p { position: relative; padding-left: 2.2rem; }
+.info .side { position: absolute; left: 0; top: 0.4em; width: 1.2rem; text-align: center; }
