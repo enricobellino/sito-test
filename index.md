@@ -9,7 +9,7 @@ layout: default
     <p>My research focuses on relativistic positioning systems, combining analytical methods with numerical simulations.</p>
     <div class="contacts">
       <a href="#" onclick="location.href = 'mai' + 'lto:' + 'enrico.bellino' + '@' + 'unito.it'; return false;"><i class="fa-solid fa-envelope"></i> enrico (dot) bellino (at) unito (dot) it</a>
-      <a href="https://orcid.org/0009-0004-5813-8106"><i class="fa-brands fa-orcid"></a>
+      <a href="https://orcid.org/0009-0004-5813-8106"><i class="fa-brands fa-orcid"></i></a>
     </div>
   </div>
   <img src="{{ '/assets/img/photo.jpg' | relative_url }}" alt="Portrait of {{ site.title }}">
