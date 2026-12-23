@@ -77,11 +77,6 @@ body { line-height: 1.65; }
 
 .contacts a:hover { border-color: var(--accent); }
 
-/* Colours: gold on charcoal */
-:root { --bar1: #23221f; --bar2: #35322a; }
-:root[data-theme="dark"] { --bar1: #161512; --bar2: #25231d; }
-.site-name { color: #e8b923 !important; }
-
 /* Footer at the bottom, more space under the top bar */
 body {
   display: flex;
