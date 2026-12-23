@@ -83,3 +83,26 @@ body { line-height: 1.65; }
 }
 
 .contacts a:hover { border-color: var(--accent); }
+
+/* Footer at the bottom, more space under the top bar */
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  min-height: 100dvh;
+}
+
+.main-content {
+  flex: 1 0 auto;
+  width: 100%;
+  padding-top: 4rem;
+}
+
+.site-footer {
+  margin: 0;
+  padding: 1.5rem 1rem;
+}
+
+@media (max-width: 42em) {
+  .main-content { padding-top: 2rem; }
+}
