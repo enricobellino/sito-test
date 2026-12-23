@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Extra
-permalink: /extra/
+permalink: /materials/
 ---
 
 ## Extra
