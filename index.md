@@ -14,19 +14,3 @@ layout: default
   </div>
   <img src="{{ '/assets/img/photo.jpg' | relative_url }}" alt="Portrait of {{ site.title }}">
 </div>
-
-<h2>Simulations</h2>
-
-{% for s in site.data.simulations %}
-<figure>
-  {% assign src = '/assets/sim/' | append: s.file | relative_url %}
-  {% if s.file contains '.mp4' %}
-    <video src="{{ src }}" autoplay loop muted playsinline controls></video>
-  {% else %}
-    <img src="{{ src }}" alt="{{ s.title }}" loading="lazy">
-  {% endif %}
-  <figcaption><strong>{{ s.title }}.</strong> {{ s.caption }}</figcaption>
-</figure>
-{% endfor %}
-
-<p><a href="{{ '/extra/' | relative_url }}">Codes and additional material</a></p>
